@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "532134692824",
+    "project_id": "clearanceapp-342b4",
+    "storage_bucket": "clearanceapp-342b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532134692824:android:5b29f81ff06393d6c314ad",
+        "android_client_info": {
+          "package_name": "com.example.clearpasspwc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoNtqwvL4Ti6-Xvc2I_bfVfCbBF1W9gsM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
